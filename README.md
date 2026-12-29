@@ -6,6 +6,9 @@ Implementation of parts of C++'s numerics libraries in TypeScript/JavaScript, in
 
 - [`copysign`](https://en.cppreference.com/c/numeric/math/copysign)
 - [`fabs`](https://en.cppreference.com/c/numeric/math/fabs)
+- [`fdim`](https://en.cppreference.com/c/numeric/math/fdim)
+- [`fmax`](https://en.cppreference.com/c/numeric/math/fmax)
+- [`fmin`](https://en.cppreference.com/c/numeric/math/fmin)
 - [`fpclassify`](https://en.cppreference.com/c/numeric/math/fpclassify)
 - [`frexp`](https://en.cppreference.com/c/numeric/math/frexp)
 - [`hypot`](https://en.cppreference.com/cpp/numeric/math/hypot)

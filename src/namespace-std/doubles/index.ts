@@ -1,5 +1,8 @@
 export { copysign } from "./copysign.ts";
 export { fabs } from "./fabs.ts";
+export { fdim } from "./fdim.ts";
+export { fmax } from "./fmax.ts";
+export { fmin } from "./fmin.ts";
 export { fpclassify } from "./fpclassify.ts";
 export { frexp, type FrexpResult } from "./frexp.ts";
 export { hypot } from "./hypot.ts";
