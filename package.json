@@ -23,7 +23,8 @@
 	"author": "Oskar Larsson Högfeldt <oskar@oskar.pm>",
 	"contributors": [
 		"Oskar Larsson Högfeldt <oskar@oskar.pm>",
-		"Joey Jo <joeyjosha@proton.me>"
+		"Joey Jo <joeyjosha@proton.me>",
+		"Runke Zhao (https://github.com/jun-heng-zhao)"
 	],
 	"license": "MIT",
 	"description": "C's and C++'s math functions in TypeScript & JavaScript",
